@@ -1,0 +1,12 @@
+{
+  "validation_confusion_matrix": [
+    [
+      107,
+      32
+    ],
+    [
+      15,
+      86
+    ]
+  ]
+}

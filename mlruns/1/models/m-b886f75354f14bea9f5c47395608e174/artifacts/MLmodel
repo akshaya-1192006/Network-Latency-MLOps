@@ -1,0 +1,25 @@
+artifact_path: file:C:/Users/suman/OneDrive/Desktop/4613/Network_Latency_MLOps/mlruns/1/models/m-b886f75354f14bea9f5c47395608e174/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - features.engineer_features
+    - numpy.dtype
+mlflow_version: 3.18.0
+model_id: m-b886f75354f14bea9f5c47395608e174
+model_size_bytes: 127843
+model_uuid: m-b886f75354f14bea9f5c47395608e174
+prompts: null
+run_id: 3b482fcb0f144bc58b4b41fa8fba1ba7
+utc_time_created: '2026-12-07 09:32:32.150481'

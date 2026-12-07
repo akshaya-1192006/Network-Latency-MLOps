@@ -1,0 +1,53 @@
+[
+    {
+        "dataset": "V1",
+        "accuracy": 0.83125,
+        "macro_precision": 0.824609301449821,
+        "macro_recall": 0.7960164835164836,
+        "macro_f1": 0.8067200572681312,
+        "confusion_matrix": [
+            [
+                95,
+                9
+            ],
+            [
+                18,
+                38
+            ]
+        ]
+    },
+    {
+        "dataset": "V2",
+        "accuracy": 0.825,
+        "macro_precision": 0.8209718670076727,
+        "macro_recall": 0.8209718670076727,
+        "macro_f1": 0.8209718670076727,
+        "confusion_matrix": [
+            [
+                27,
+                7
+            ],
+            [
+                7,
+                39
+            ]
+        ]
+    },
+    {
+        "dataset": "Pooled",
+        "accuracy": 0.8291666666666667,
+        "macro_precision": 0.8289444810182138,
+        "macro_recall": 0.8194799658994032,
+        "macro_f1": 0.8229419703103913,
+        "confusion_matrix": [
+            [
+                122,
+                16
+            ],
+            [
+                25,
+                77
+            ]
+        ]
+    }
+]
